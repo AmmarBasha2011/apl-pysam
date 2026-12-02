@@ -1,0 +1,20 @@
+{
+  "name": "pysam",
+  "package": "pysam",
+  "version": "1.0.0",
+  "title": "مكتبة pysam — ملفات الجينوم SAM/BAM للغة APL",
+  "description": "ملفات الجينوم SAM/BAM. كلمات عربية للغة APL تلف حزمة pysam.",
+  "entry": "pysam_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysam"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysam"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysam"
+}
