@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pysam للغة APL
 
 ملفات الجينوم SAM/BAM. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pysam`.
